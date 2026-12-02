@@ -1,0 +1,154 @@
+/* =========================================
+       UNIFORM ACADEMIC DETAILS GRID
+       ========================================= */
+    .academic-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .detail-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 14px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .detail-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .detail-value {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* =========================================
+       DIVIDER & ABOUT ME BIO SECTION
+       ========================================= */
+    .divider {
+      height: 1px;
+      width: 100%;
+      background: linear-gradient(
+        to right,
+        transparent,
+        var(--border-soft) 20%,
+        var(--accent-sage) 50%,
+        var(--border-soft) 80%,
+        transparent
+      );
+      border: none;
+      margin: 0 auto 24px;
+      opacity: 0.75;
+    }
+
+    .about-section {
+      text-align: center;
+      padding: 0 6px;
+    }
+
+    .about-heading {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-sage-dark);
+      margin-bottom: 10px;
+    }
+
+    .about-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* =========================================
+       RESPONSIVE ADJUSTMENTS (MOBILE)
+       ========================================= */
+    @media (max-width: 480px) {
+      .portfolio-card {
+        padding: 36px 22px;
+        border-radius: 20px;
+      }
+
+      .photo-wrapper {
+        width: 116px;
+        height: 116px;
+      }
+
+      .student-name {
+        font-size: 1.5rem;
+      }
+
+      .academic-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .detail-box {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 18px;
+      }
+
+      .detail-label {
+        margin-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CENTERED PROFILE CARD -->
+  <main class="portfolio-card">
+
+    <!-- PROFILE PHOTO: Replace '8283.jpg' with your own image file name if needed -->
+    <div class="photo-wrapper">
+      <img
+        src="8283.jpg"
+        alt="Profile Photo of Raisa Alam"
+        class="profile-photo"
+      />
+    </div>
+
+    <!-- FULL NAME: Replace text below to update your name -->
+    <h1 class="student-name">Raisa Alam</h1>
+    <span class="student-tag">Student Portfolio</span>
+
+    <!-- ACADEMIC DETAILS GRID: Update Class, Form, and Roll Number values below -->
+    <section class="academic-grid" aria-label="Academic Details">
+      <div class="detail-box">
+        <span class="detail-label">Class</span>
+        <span class="detail-value">11</span>
+      </div>
+
+      <div class="detail-box">
+        <span class="detail-label">Form</span>
+        <span class="detail-value">Kadam</span>
+      </div>
+
+      <div class="detail-box">
+        <span class="detail-label">Roll</span>
+        <span class="detail-value">3</span>
+      </div>
+    </section>
+
+    <!-- CLEAN DIVIDER LINE -->
+    <hr class="divider" />
+
+    <!-- ABOUT ME SECTION: Replace the bio paragraph below with your own 2–3 lines -->
+    <section class="about-section" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="about-heading">About Me</h2>
