@@ -1,6 +1,111 @@
-/* =========================================
-       UNIFORM ACADEMIC DETAILS GRID
-       ========================================= */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raisa Alam | Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-page: #f5f2eb;
+      --bg-card: #faf9f6;
+      --bg-subtle: #eff2ee;
+      --accent-sage: #8fa696;
+      --accent-sage-dark: #6f8676;
+      --text-primary: #3e4a47;
+      --text-secondary: #687571;
+      --border-soft: #e2e5df;
+      --shadow-soft: 0 18px 40px -12px rgba(62, 74, 71, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background-color: var(--bg-page);
+      background-image: radial-gradient(
+        circle at top right,
+        rgba(143, 166, 150, 0.16),
+        transparent 55%
+      );
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .portfolio-card {
+      width: 100%;
+      max-width: 480px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 24px;
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .portfolio-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 46px -12px rgba(62, 74, 71, 0.16);
+    }
+
+    .photo-wrapper {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 22px;
+      padding: 5px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-sage), #d8dfd7);
+      box-shadow: 0 8px 20px rgba(111, 134, 118, 0.18);
+    }
+
+    .profile-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      border-radius: 50%;
+      display: block;
+      background-color: var(--bg-subtle);
+      border: 3px solid var(--bg-card);
+    }
+
+    .student-name {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .student-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-sage-dark);
+      margin-bottom: 28px;
+    }
+
     .academic-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -35,9 +140,6 @@
       color: var(--text-primary);
     }
 
-    /* =========================================
-       DIVIDER & ABOUT ME BIO SECTION
-       ========================================= */
     .divider {
       height: 1px;
       width: 100%;
@@ -75,9 +177,6 @@
       line-height: 1.7;
     }
 
-    /* =========================================
-       RESPONSIVE ADJUSTMENTS (MOBILE)
-       ========================================= */
     @media (max-width: 480px) {
       .portfolio-card {
         padding: 36px 22px;
@@ -112,23 +211,19 @@
 </head>
 <body>
 
-  <!-- CENTERED PROFILE CARD -->
   <main class="portfolio-card">
 
-    <!-- PROFILE PHOTO: Replace '8283.jpg' with your own image file name if needed -->
     <div class="photo-wrapper">
       <img
-        src="8283.jpg"
+        src="IMG_20261008_172436_521.jpg"
         alt="Profile Photo of Raisa Alam"
         class="profile-photo"
       />
     </div>
 
-    <!-- FULL NAME: Replace text below to update your name -->
     <h1 class="student-name">Raisa Alam</h1>
     <span class="student-tag">Student Portfolio</span>
 
-    <!-- ACADEMIC DETAILS GRID: Update Class, Form, and Roll Number values below -->
     <section class="academic-grid" aria-label="Academic Details">
       <div class="detail-box">
         <span class="detail-label">Class</span>
@@ -146,9 +241,18 @@
       </div>
     </section>
 
-    <!-- CLEAN DIVIDER LINE -->
     <hr class="divider" />
 
-    <!-- ABOUT ME SECTION: Replace the bio paragraph below with your own 2–3 lines -->
     <section class="about-section" aria-labelledby="about-heading">
       <h2 id="about-heading" class="about-heading">About Me</h2>
+      <p class="about-text">
+        I am a dedicated Class 11 student in Form Kadam with a strong curiosity for science,
+        literature, and creative problem-solving. Outside the classroom, I enjoy reading,
+        sketching, and exploring new ideas that inspire thoughtful learning.
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>
