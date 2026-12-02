@@ -4,255 +4,77 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Raisa Alam | Personal Portfolio</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <style>
-    :root {
-      --bg-page: #f5f2eb;
-      --bg-card: #faf9f6;
-      --bg-subtle: #eff2ee;
-      --accent-sage: #8fa696;
-      --accent-sage-dark: #6f8676;
-      --text-primary: #3e4a47;
-      --text-secondary: #687571;
-      --border-soft: #e2e5df;
-      --shadow-soft: 0 18px 40px -12px rgba(62, 74, 71, 0.12);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-      background-color: var(--bg-page);
-      background-image: radial-gradient(
-        circle at top right,
-        rgba(143, 166, 150, 0.16),
-        transparent 55%
-      );
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: var(--text-primary);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .portfolio-card {
-      width: 100%;
-      max-width: 480px;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: 24px;
-      padding: 44px 36px;
-      text-align: center;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .portfolio-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 22px 46px -12px rgba(62, 74, 71, 0.16);
-    }
-
-    .photo-wrapper {
-      width: 132px;
-      height: 132px;
-      margin: 0 auto 22px;
-      padding: 5px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent-sage), #d8dfd7);
-      box-shadow: 0 8px 20px rgba(111, 134, 118, 0.18);
-    }
-
-    .profile-photo {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 22%;
-      border-radius: 50%;
-      display: block;
-      background-color: var(--bg-subtle);
-      border: 3px solid var(--bg-card);
-    }
-
-    .student-name {
-      font-family: 'Poppins', sans-serif;
-      font-size: 1.75rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
-      margin-bottom: 6px;
-    }
-
-    .student-tag {
-      display: inline-block;
-      font-size: 0.82rem;
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent-sage-dark);
-      margin-bottom: 28px;
-    }
-
-    .academic-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-
-    .detail-box {
-      background-color: var(--bg-subtle);
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 14px 10px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .detail-label {
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-secondary);
-      margin-bottom: 4px;
-    }
-
-    .detail-value {
-      font-family: 'Poppins', sans-serif;
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
-
-    .divider {
-      height: 1px;
-      width: 100%;
-      background: linear-gradient(
-        to right,
-        transparent,
-        var(--border-soft) 20%,
-        var(--accent-sage) 50%,
-        var(--border-soft) 80%,
-        transparent
-      );
-      border: none;
-      margin: 0 auto 24px;
-      opacity: 0.75;
-    }
-
-    .about-section {
-      text-align: center;
-      padding: 0 6px;
-    }
-
-    .about-heading {
-      font-family: 'Poppins', sans-serif;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent-sage-dark);
-      margin-bottom: 10px;
-    }
-
-    .about-text {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    @media (max-width: 480px) {
-      .portfolio-card {
-        padding: 36px 22px;
-        border-radius: 20px;
-      }
-
-      .photo-wrapper {
-        width: 116px;
-        height: 116px;
-      }
-
-      .student-name {
-        font-size: 1.5rem;
-      }
-
-      .academic-grid {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
-
-      .detail-box {
-        flex-direction: row;
-        justify-content: space-between;
-        padding: 12px 18px;
-      }
-
-      .detail-label {
-        margin-bottom: 0;
-      }
-    }
-  </style>
 </head>
-<body>
+<body bgcolor="#F5F2EB" text="#3E4A47">
 
-  <main class="portfolio-card">
+  <br /><br />
 
-    <div class="photo-wrapper">
-      <img
-        src="IMG_20261008_172436_521.jpg"
-        alt="Profile Photo of Raisa Alam"
-        class="profile-photo"
-      />
-    </div>
+  <!-- CENTERED PROFILE CONTAINER (Pure HTML Table Layout, Zero CSS) -->
+  <table align="center" width="92%" cellpadding="28" cellspacing="0" border="1" bordercolor="#D8DFD7" bgcolor="#FAF9F6">
+    <tr>
+      <td align="center">
 
-    <h1 class="student-name">Raisa Alam</h1>
-    <span class="student-tag">Student Portfolio</span>
+        <!-- PROFILE PHOTO -->
+        <img
+          src="IMG_20261008_172436_521.jpg"
+          alt="Profile Photo of Raisa Alam"
+          width="140"
+          height="140"
+          border="2"
+        />
 
-    <section class="academic-grid" aria-label="Academic Details">
-      <div class="detail-box">
-        <span class="detail-label">Class</span>
-        <span class="detail-value">11</span>
-      </div>
+        <!-- NAME & SUBTITLE -->
+        <h1><font face="Arial, Helvetica, sans-serif" color="#3E4A47">Raisa Alam</font></h1>
+        <p><font face="Arial, Helvetica, sans-serif" size="2" color="#6F8676"><b>STUDENT PORTFOLIO</b></font></p>
 
-      <div class="detail-box">
-        <span class="detail-label">Form</span>
-        <span class="detail-value">Kadam</span>
-      </div>
+        <br />
 
-      <div class="detail-box">
-        <span class="detail-label">Roll</span>
-        <span class="detail-value">3</span>
-      </div>
-    </section>
+        <!-- UNIFORM ACADEMIC DETAILS GRID -->
+        <table width="100%" cellpadding="12" cellspacing="8" border="1" bordercolor="#E2E5DF" bgcolor="#EFF2EE">
+          <tr>
+            <td align="center" width="33%">
+              <font face="Arial, Helvetica, sans-serif" size="1" color="#687571"><b>CLASS</b></font><br />
+              <font face="Arial, Helvetica, sans-serif" size="3" color="#3E4A47"><b>11</b></font>
+            </td>
+            <td align="center" width="34%">
+              <font face="Arial, Helvetica, sans-serif" size="1" color="#687571"><b>FORM</b></font><br />
+              <font face="Arial, Helvetica, sans-serif" size="3" color="#3E4A47"><b>Kadam</b></font>
+            </td>
+            <td align="center" width="33%">
+              <font face="Arial, Helvetica, sans-serif" size="1" color="#687571"><b>ROLL</b></font><br />
+              <font face="Arial, Helvetica, sans-serif" size="3" color="#3E4A47"><b>3</b></font>
+            </td>
+          </tr>
+        </table>
 
-    <hr class="divider" />
+        <br />
 
-    <section class="about-section" aria-labelledby="about-heading">
-      <h2 id="about-heading" class="about-heading">About Me</h2>
-      <p class="about-text">
-        I am a dedicated Class 11 student in Form Kadam with a strong curiosity for science,
-        literature, and creative problem-solving. Outside the classroom, I enjoy reading,
-        sketching, and exploring new ideas that inspire thoughtful learning.
-      </p>
-    </section>
+        <!-- CLEAN DIVIDER LINE -->
+        <hr width="85%" size="1" color="#8FA696" />
 
-  </main>
+        <br />
+
+        <!-- ABOUT ME SECTION -->
+        <h2><font face="Arial, Helvetica, sans-serif" size="3" color="#6F8676">ABOUT ME</font></h2>
+        <p>
+          <font face="Arial, Helvetica, sans-serif" size="3" color="#52605C">
+            I am a dedicated Class 11 student in Form Kadam with a strong curiosity for science,
+            literature, and creative problem-solving. Outside the classroom, I enjoy reading,
+            sketching, and exploring new ideas that inspire thoughtful learning.
+          </font>
+        </p>
+
+      </td>
+    </tr>
+  </table>
+
+  <br /><br />
 
 </body>
 </html>
+
+      
+      
+    
+
+  
